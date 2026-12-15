@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="52" height="38" viewBox="0 0 52 38">
-  <style>
-    rect{fill:#1967d2;stroke:#1967d2}text{fill:white}
-  </style>
-  <rect x="0.5" y="5.5" width="48" height="27" rx="6"/>
-  <text x="24.5" y="24" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-size="14" font-weight="600">EN</text>
-</svg>

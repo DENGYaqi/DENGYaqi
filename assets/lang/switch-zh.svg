@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="36" viewBox="0 0 96 36">
+  <title>EN / 中文 · Switch to English</title>
+  <style>
+    rect { fill: #f6f8fa; stroke: #c6cdd5 }
+    text { fill: #303844 }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #212830; stroke: #48525e }
+      text { fill: #e6edf3 }
+    }
+    .active { fill: #fff }
+  </style>
+  <rect x=".5" y="4.5" width="95" height="27" rx="6.5"/>
+  <path d="M48 4h41a7 7 0 0 1 7 7v14a7 7 0 0 1-7 7H48Z" fill="#0969da"/>
+  <g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+    <text x="24" y="22.5">EN</text>
+    <text x="72" y="22.5" class="active">中文</text>
+  </g>
+</svg>

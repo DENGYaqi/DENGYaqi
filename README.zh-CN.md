@@ -1,12 +1,13 @@
 <h1>
-  <a href="https://github.com/DENGYaqi/DENGYaqi/blob/main/README.zh-CN.md" title="简体中文"><img align="right" src="./assets/lang/zh-active.svg" alt="中文" width="58" height="38"></a>
-  <a href="https://github.com/DENGYaqi" title="English"><img align="right" src="./assets/lang/en.svg" alt="EN" width="52" height="38"></a>
+  <div align="right"><a href="https://github.com/DENGYaqi" title="Switch to English"><img align="right" src="./assets/lang/switch-zh.svg" alt="EN / 中文 · Switch to English" width="96" height="36"></a></div>
   邓雅琪
 </h1>
 
 **AI 研发主管** · 企业级 AI 系统、智能体与知识工程
 
 我负责 AI 平台、智能体工作流和检索增强生成（RAG）系统的技术规划与交付。结合自然语言处理、知识图谱和后端开发经验，我把早期原型逐步打磨成能在生产环境中稳定运行的应用。
+
+**我是一个长期主义者。** 热爱生活，也爱钻研技术，尤其是有趣的新技术。欢迎联系我，一起交流。
 
 ### 📝 最新文章
 

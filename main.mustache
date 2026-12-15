@@ -1,12 +1,13 @@
 <h1>
-  <a href="https://github.com/DENGYaqi/DENGYaqi/blob/main/README.zh-CN.md" title="简体中文"><img align="right" src="./assets/lang/zh.svg" alt="中文" width="58" height="38"></a>
-  <a href="https://github.com/DENGYaqi" title="English"><img align="right" src="./assets/lang/en-active.svg" alt="EN" width="52" height="38"></a>
+  <div align="right"><a href="https://github.com/DENGYaqi/DENGYaqi/blob/main/README.zh-CN.md" title="切换到中文"><img align="right" src="./assets/lang/switch-en.svg" alt="EN / 中文 · 切换到中文" width="96" height="36"></a></div>
   Yaqi Deng
 </h1>
 
 **AI R&D Lead** · Enterprise AI systems, agents, and knowledge engineering
 
 I lead technical direction and delivery for AI platforms, agent workflows, and RAG systems. My background in NLP, knowledge graphs, and backend engineering helps me build reliable applications from early prototypes through production.
+
+**I’m a long-term thinker.** I love life and enjoy diving deep into technology, especially when something new sparks my curiosity. I’m always happy to connect and exchange ideas.
 
 ### 📝 Recent writing
 
