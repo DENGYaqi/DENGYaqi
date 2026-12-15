@@ -7,7 +7,7 @@
 
 I lead technical direction and delivery for AI platforms, agent workflows, and RAG systems. My background in NLP, knowledge graphs, and backend engineering helps me build reliable applications from early prototypes through production.
 
-**I’m a long-term thinker.** I love life and enjoy diving deep into technology, especially when something new sparks my curiosity. I’m always happy to connect and exchange ideas.
+**I am a longtermist.** I am passionate about open source and enjoy exploring emerging technologies and experimenting with new ideas.
 
 ### 📝 Recent writing
 
