@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="38" viewBox="0 0 52 38">
+  <style>
+    rect{fill:#f6f8fa;stroke:#c8d1db}text{fill:#334155}
+    @media(prefers-color-scheme:dark){rect{fill:#212830;stroke:#4b5563}text{fill:#f0f6fc}}
+  </style>
+  <rect x="0.5" y="5.5" width="48" height="27" rx="6"/>
+  <text x="24.5" y="24" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-size="14" font-weight="600">EN</text>
+</svg>
