@@ -13,6 +13,10 @@ I lead technical direction and delivery for AI platforms, agent workflows, and R
 - [Technical writing](https://dengyaqi.github.io/en/blog/) — engineering notes
 - [Resume](https://dengyaqi.github.io/assets/files/resume/deng-yaqi-ai-rd-resume.pdf) — PDF
 
+### 🧰 Handy tools · 便利工具
+
+- [DeskNest · 桌面小窝](https://github.com/DENGYaqi/DeskNest/blob/main/README.md) — Organize Windows desktop icons and restore your layout in one click.
+
 ### Contact
 
 - **Email:** [yaqidengtravail@gmail.com](mailto:yaqidengtravail@gmail.com)
