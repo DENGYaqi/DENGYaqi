@@ -3,9 +3,7 @@
   Yaqi Deng
 </h1>
 
-**AI R&D Lead** · Enterprise AI systems, agents, and knowledge engineering
-
-I lead technical direction and delivery for AI platforms, agent workflows, and RAG systems. My background in NLP, knowledge graphs, and backend engineering helps me build reliable applications from early prototypes through production.
+I lead R&D for enterprise AI systems, with a focus on AI agents, retrieval-augmented generation (RAG), natural language processing, and knowledge graphs. My work centers on applying AI to real-world business challenges.
 
 **I am a longtermist.** I am passionate about open source and enjoy exploring emerging technologies and experimenting with new ideas.
 
