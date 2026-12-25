@@ -5,9 +5,15 @@
 
 I lead R&D for enterprise AI systems, with a focus on AI agents, retrieval-augmented generation (RAG), natural language processing, and knowledge graphs. My work centers on applying AI to real-world business challenges.
 
-**I am a longtermist.** I am passionate about open source and enjoy exploring emerging technologies and experimenting with new ideas.
-
-**I have a knack for coming up with fresh ideas and turning them into working proofs of concept. Feel free to explore my projects for inspiration!**
+<table>
+  <tr>
+    <td width="1200" height="104">
+      <img align="left" src="./assets/idea.svg" width="74" alt="">
+      <p>I’m a <strong>longtermist</strong>. I love open source and enjoy exploring emerging technologies.<br>I like dreaming up ideas and have a knack for turning them into <strong>working prototypes</strong>.</p>
+      <a href="#ideas">Feel free to explore my projects for inspiration! ↓</a>
+    </td>
+  </tr>
+</table>
 
 ### 📝 Recent writing
 
@@ -21,6 +27,11 @@ I lead R&D for enterprise AI systems, with a focus on AI agents, retrieval-augme
 ### 🧰 Handy tools
 
 - [DeskNest](https://github.com/DENGYaqi/DeskNest/blob/main/README.en.md) — Organize Windows desktop icons and restore your layout in one click.
+
+### <a name="ideas"></a>💡 Ideas & PoCs
+
+- [Aine](https://github.com/DENGYaqi/Aine) — What would a programming language look like if AI agents wrote most of the code?
+- [Snowkin](https://github.com/DENGYaqi/snowkin) — What if your virtual pet adopted you back after a week?
 
 ### 📬 Contact
 

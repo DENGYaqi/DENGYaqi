@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="74" viewBox="0 -5 84 84" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Ideas &amp; PoCs</title>
+  <style>
+    svg { --glow: #eef6ff; --link: #0969da; --gold: #ac6000; --lit: #fff3bd }
+    @media (prefers-color-scheme: dark) {
+      svg { --glow: #101e31; --link: #4493f8; --gold: #ffcf54; --lit: #412f12 }
+    }
+  </style>
+  <circle cx="42" cy="37" r="31" fill="var(--glow)"/>
+  <g stroke="var(--link)" stroke-width="3">
+    <path d="M16 28 5 38l11 10M68 28l11 10-11 10"/>
+    <path d="M35 57h14M37 62h10M40 66h4"/>
+  </g>
+  <g stroke="var(--gold)" stroke-width="2.5">
+    <path d="M35 52c0-9-10-10-10-21a17 17 0 1 1 34 0c0 11-10 12-10 21Z" fill="var(--lit)"/>
+    <path d="M42 9V4M26 14l-4-5M58 14l4-5M21 22l-5-2M63 22l5-2"/>
+    <path d="M39 52v-9l-5-10c-3-7 6-6 8 0 2-6 11-7 8 0l-5 10v9" stroke-width="2"/>
+  </g>
+  <path d="M18 53v8m-4-4h8M72 10v6m-3-3h6" stroke="var(--link)" stroke-width="1.8"/>
+</svg>
