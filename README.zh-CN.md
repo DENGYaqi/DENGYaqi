@@ -10,7 +10,7 @@
     <td width="1200" height="94">
       <img align="left" src="./assets/idea.svg" width="74" alt="">
       <p>我是一个<strong>长期主义者</strong>，热爱开源，乐于探索前沿技术。我喜欢琢磨新点子，也擅长把它们做成<strong>能跑起来的原型</strong>。</p>
-      <a href="#ideas">欢迎来我的项目里找找灵感 ↓</a>
+      <a href="#user-content--创意与原型poc">欢迎来我的项目里找找灵感 ↓</a>
     </td>
   </tr>
 </table>
@@ -28,7 +28,7 @@
 
 - [桌面小窝](https://github.com/DENGYaqi/DeskNest/blob/main/README.md) — 整理 Windows 桌面图标，一键恢复原有布局。
 
-### <a name="ideas"></a>💡 创意与原型（PoC）
+### 💡 创意与原型（PoC）
 
 - [Aine](https://github.com/DENGYaqi/Aine/blob/main/README.zh.md) — 如果大部分代码都由 AI 来写，编程语言会长什么样？
 - [Snowkin](https://github.com/DENGYaqi/snowkin) — 要是养了七天的电子宠物反过来领养了你呢？
