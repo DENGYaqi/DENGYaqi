@@ -18,6 +18,8 @@ I lead R&D for enterprise AI systems, with a focus on AI agents, retrieval-augme
 ### 📝 Recent writing
 
 - [Understanding perplexity: How models predict the next token](https://dengyaqi.github.io/en/posts/2026/10/06/perplexity-next-token-prompt-compression/)
+- [JVM Principles and Practice](https://dengyaqi.github.io/en/posts/2025/02/18/jvm/)
+- [Kafka Principles and Practice](https://dengyaqi.github.io/en/posts/2025/02/02/kafka/)
 
 ### 🧭 Explore
 

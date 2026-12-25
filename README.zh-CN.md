@@ -18,6 +18,8 @@
 ### 📝 最新文章
 
 - [从零看懂困惑度：模型怎样预测下一个词元](https://dengyaqi.github.io/zh/posts/2026/10/06/perplexity-next-token-prompt-compression/)
+- [JVM 原理解析与实战](https://dengyaqi.github.io/zh/posts/2025/02/18/jvm/)
+- [Kafka 原理解析与实战](https://dengyaqi.github.io/zh/posts/2025/02/02/kafka/)
 
 ### 🧭 探索更多
 
