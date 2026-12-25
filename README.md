@@ -7,6 +7,8 @@ I lead R&D for enterprise AI systems, with a focus on AI agents, retrieval-augme
 
 **I am a longtermist.** I am passionate about open source and enjoy exploring emerging technologies and experimenting with new ideas.
 
+**I have a knack for coming up with fresh ideas and turning them into working proofs of concept. Feel free to explore my projects for inspiration!**
+
 ### 📝 Recent writing
 
 - [Understanding perplexity: How models predict the next token](https://dengyaqi.github.io/en/posts/2026/10/06/perplexity-next-token-prompt-compression/)

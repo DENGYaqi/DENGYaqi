@@ -7,6 +7,8 @@
 
 <strong>我是一个长期主义者。</strong>热爱开源，喜欢探索前沿技术，尝试新的想法。
 
+<strong>我擅长构思新点子，并将它们做成可运行的概念验证原型（PoC）。欢迎来我的项目里寻找灵感！</strong>
+
 ### 📝 最新文章
 
 - [从零看懂困惑度：模型怎样预测下一个词元](https://dengyaqi.github.io/zh/posts/2026/10/06/perplexity-next-token-prompt-compression/)
